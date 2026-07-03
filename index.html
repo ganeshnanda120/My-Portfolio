@@ -13,7 +13,7 @@
     <meta name="author" content="Ganesh Nanda" />
 
     <!-- Style Sheet Link -->
-    <link rel="stylesheet" href="./src/index.css?v=5" />
+    <link rel="stylesheet" href="./src/index.css?v=10" />
     <!-- System Theme Preference Detection -->
     <script>
       (function() {
@@ -39,39 +39,41 @@
 
     <!-- Sticky Navigation Navbar -->
     <header class="navbar">
-      <div class="nav-brand" style="cursor: pointer; display: flex; align-items: center; gap: 10px;" onclick="scrollToSection('home')">
-        <img src="./src/assets/ganesh_dp.png" alt="Ganesh Nanda Logo" style="width: 32px; height: 32px; border-radius: 50%; object-fit: cover; border: 2px solid var(--accent); transition: transform 0.3s ease; display: block;" class="brand-logo" />
-        <span style="font-size: 18px; font-weight: 600; color: var(--text-secondary);">ganeshnanda.in</span>
-      </div>
+      <div class="navbar-container">
+        <div class="nav-brand" style="cursor: pointer; display: flex; align-items: center; gap: 10px;" onclick="scrollToSection('home')">
+          <img src="./src/assets/ganesh_dp.png" alt="Ganesh Nanda Logo" style="width: 32px; height: 32px; border-radius: 50%; object-fit: cover; border: 2px solid var(--accent); transition: transform 0.3s ease; display: block;" class="brand-logo" />
+          <span style="font-size: 18px; font-weight: 600; color: var(--text-secondary);">ganeshnanda.in</span>
+        </div>
 
-      <nav>
-        <ul id="nav-links" class="nav-links">
-          <li><a class="nav-link active" onclick="scrollToSection('home')" data-i18n="navHome">Home</a></li>
-          <li><a class="nav-link" onclick="scrollToSection('about')" data-i18n="navAbout">About</a></li>
-          <li><a class="nav-link" onclick="scrollToSection('skills')" data-i18n="navSkills">Skills</a></li>
-          <li><a class="nav-link" onclick="scrollToSection('projects')" data-i18n="navProjects">Projects</a></li>
-          <li><a class="nav-link" onclick="scrollToSection('experience')" data-i18n="navExperience">Experience</a></li>
-          <li><a class="nav-link" onclick="scrollToSection('certifications')" data-i18n="navCertifications">Certifications</a></li>
-          <li><a class="nav-link" onclick="scrollToSection('contact')" data-i18n="navContact">Contact</a></li>
-        </ul>
-      </nav>
+        <nav>
+          <ul id="nav-links" class="nav-links">
+            <li><a class="nav-link active" onclick="scrollToSection('home')" data-i18n="navHome">Home</a></li>
+            <li><a class="nav-link" onclick="scrollToSection('about')" data-i18n="navAbout">About</a></li>
+            <li><a class="nav-link" onclick="scrollToSection('skills')" data-i18n="navSkills">Skills</a></li>
+            <li><a class="nav-link" onclick="scrollToSection('projects')" data-i18n="navProjects">Projects</a></li>
+            <li><a class="nav-link" onclick="scrollToSection('experience')" data-i18n="navExperience">Experience</a></li>
+            <li><a class="nav-link" onclick="scrollToSection('certifications')" data-i18n="navCertifications">Certifications</a></li>
+            <li><a class="nav-link" onclick="scrollToSection('contact')" data-i18n="navContact">Contact</a></li>
+          </ul>
+        </nav>
 
-      <div class="nav-actions">
-        <!-- Multi-language Toggle -->
-        <button id="lang-toggle" class="lang-toggle" onclick="toggleLanguage()" title="Switch Language">
-          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-globe"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
-          <span id="lang-label" style="font-size: 11px; font-weight: bold; margin-left: 2px;">HI</span>
-        </button>
-        
-        <!-- Light/Dark Toggle -->
-        <button id="theme-toggle" class="theme-toggle" onclick="toggleTheme()" title="Toggle Theme">
-          <!-- Icon will be set dynamically via JS -->
-        </button>
+        <div class="nav-actions">
+          <!-- Multi-language Toggle -->
+          <button id="lang-toggle" class="lang-toggle" onclick="toggleLanguage()" title="Switch Language">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-globe"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+            <span id="lang-label" style="font-size: 11px; font-weight: bold; margin-left: 2px;">HI</span>
+          </button>
+          
+          <!-- Light/Dark Toggle -->
+          <button id="theme-toggle" class="theme-toggle" onclick="toggleTheme()" title="Toggle Theme">
+            <!-- Icon will be set dynamically via JS -->
+          </button>
 
-        <!-- Mobile Menu Trigger -->
-        <button class="menu-btn" onclick="toggleMobileMenu()">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
-        </button>
+          <!-- Mobile Menu Trigger -->
+          <button class="menu-btn" onclick="toggleMobileMenu()">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+          </button>
+        </div>
       </div>
     </header>
 

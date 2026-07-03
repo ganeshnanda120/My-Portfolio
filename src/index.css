@@ -262,10 +262,18 @@ button, input, textarea, select {
   border-bottom: 1px solid var(--nav-border);
   z-index: 1000;
   display: flex;
+  align-items: center;
+  transition: background-color var(--transition-normal), border-color var(--transition-normal);
+}
+
+.navbar-container {
+  display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 0 40px;
-  transition: background-color var(--transition-normal), border-color var(--transition-normal);
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
 }
 
 /* Mobile Bottom Navbar styling */
@@ -1261,7 +1269,7 @@ button, input, textarea, select {
 
 /* Tablet Navigation Fit (prevents Contact button overflow) */
 @media (min-width: 769px) and (max-width: 1090px) {
-  .navbar {
+  .navbar-container {
     padding: 0 20px;
   }
   .nav-links {
@@ -1273,10 +1281,13 @@ button, input, textarea, select {
   }
 }
 
-@media (min-width: 769px) and (max-width: 992px) {
+@media (max-width: 992px) {
   .navbar .nav-brand span {
     display: none !important;
   }
+}
+
+@media (min-width: 769px) and (max-width: 992px) {
   .nav-links {
     gap: 4px;
   }
@@ -1328,8 +1339,10 @@ button, input, textarea, select {
   }
 
   .navbar {
-    display: flex;
-    justify-content: space-between;
+    padding: 0;
+  }
+
+  .navbar-container {
     padding: 0 20px;
   }
 
@@ -1485,6 +1498,14 @@ button, input, textarea, select {
   #contact .glass-card a.btn > div {
     text-align: center !important;
   }
+
+  /* Footer layout alignment on mobile to avoid overlap */
+  .footer-bottom {
+    flex-direction: column !important;
+    gap: 16px !important;
+    text-align: center !important;
+    align-items: center !important;
+  }
 }
 
 /* Print Styles to Isolate Resume */
@@ -1601,6 +1622,41 @@ button, input, textarea, select {
   }
   
   .skills-grid .glass-card {
+    padding: 16px !important;
+  }
+
+  /* One-column layout for projects showcase on small mobile viewports */
+  #projects-container.projects-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  /* Scaling skills radar map to prevent labels bleeding outside screen bounds */
+  #radar-chart-svg {
+    max-width: 260px !important;
+  }
+
+  /* Compact timeline layout adjustments to maximize readability */
+  .timeline {
+    padding: 10px 0;
+  }
+  
+  .timeline::before {
+    left: 16px;
+  }
+  
+  .timeline-item {
+    padding-left: 40px;
+    margin-bottom: 30px;
+  }
+  
+  .timeline-circle {
+    left: 8px;
+    top: 12px;
+    width: 16px;
+    height: 16px;
+  }
+  
+  .timeline-card {
     padding: 16px !important;
   }
 }
